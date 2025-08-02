@@ -1,2 +1,2 @@
 # proc-c
-A process management proxy
+A process control proxy
